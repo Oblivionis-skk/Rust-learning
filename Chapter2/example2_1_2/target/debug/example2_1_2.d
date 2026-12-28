@@ -1,0 +1,1 @@
+/Volumes/ExtensionalDisk/Users/oblivionis/Development/Rust-learning/Chapter2/example2_1_2/target/debug/example2_1_2: /Volumes/ExtensionalDisk/Users/oblivionis/Development/Rust-learning/Chapter2/example2_1_2/src/main.rs
